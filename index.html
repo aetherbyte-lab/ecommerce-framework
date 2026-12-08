@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>E-commerce Framework – Complete Online Store Starter</title>
+  <style>
+    :root {
+      --green: #2e7d32;
+      --green-light: #4caf50;
+      --green-dark: #1b5e20;
+      --gray: #555;
+      --gray-dark: #333;
+      --gray-light: #f5f5f5;
+      --gray-border: #e0e0e0;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      color: var(--gray-dark);
+      line-height: 1.6;
+      background: #fff;
+    }
+
+    .container { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
+    section { padding: 60px 0; }
+    h1, h2, h3 { color: var(--green-dark); margin-bottom: 16px; }
+    h1 { font-size: 2.4rem; }
+    h2 { font-size: 1.8rem; border-bottom: 3px solid var(--green-light); display: inline-block; padding-bottom: 6px; }
+    h3 { font-size: 1.3rem; color: var(--green); }
+
+    /* Hero */
+    .hero {
+      background: linear-gradient(135deg, var(--green-dark), var(--green));
+      color: white;
+      text-align: center;
+      padding: 80px 20px;
+    }
+    .hero h1 { color: white; font-size: 2.6rem; }
+    .hero .subtitle { font-size: 1.2rem; margin: 16px 0 24px; opacity: 0.95; max-width: 700px; margin-left: auto; margin-right: auto; }
+    .buttons { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; margin: 24px 0; }
+    .btn {
+      padding: 12px 28px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+      display: inline-block;
+    }
+    .btn-primary { background: white; color: var(--green-dark); }
+    .btn-secondary { background: transparent; color: white; border: 2px solid white; }
+    .small-line { font-size: 0.95rem; opacity: 0.9; margin-top: 12px; }
+
+    /* Screenshot placeholder */
+    .screenshot {
+      background: var(--gray-light);
+      border: 2px dashed var(--gray-border);
+      border-radius: 12px;
+      padding: 60px 20px;
+      text-align: center;
+      margin: 24px 0;
+      color: var(--gray);
+      font-style: italic;
+    }
+
+    /* Features */
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 24px;
+      margin-top: 30px;
+    }
+    .feature-card {
+      background: var(--gray-light);
+      padding: 24px;
+      border-radius: 12px;
+      border-left: 4px solid var(--green);
+    }
+
+    /* Tech stack */
+    .tech-list { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 20px; }
+    .tech-item {
+      background: var(--green);
+      color: white;
+      padding: 8px 16px;
+      border-radius: 20px;
+      font-size: 0.95rem;
+    }
+
+    /* Table */
+    table { width: 100%; border-collapse: collapse; margin: 20px 0; }
+    th, td { padding: 12px; text-align: left; border-bottom: 1px solid var(--gray-border); }
+    th { background: var(--green); color: white; }
+
+    /* FAQ */
+    .faq-item { margin-bottom: 20px; }
+    .faq-item strong { color: var(--green-dark); }
+
+    /* CTA */
+    .cta {
+      background: var(--gray-light);
+      text-align: center;
+      padding: 60px 20px;
+    }
+    .cta .btn { background: var(--green); color: white; font-size: 1.1rem; padding: 14px 32px; }
+
+    footer {
+      background: var(--gray-dark);
+      color: #ccc;
+      text-align: center;
+      padding: 40px 20px;
+      font-size: 0.95rem;
+    }
+    footer a { color: var(--green-light); text-decoration: none; }
+
+    @media (max-width: 768px) {
+      h1 { font-size: 2rem; }
+      .hero { padding: 60px 20px; }
+      section { padding: 40px 0; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- 1. Hero -->
+  <header class="hero">
+    <div class="container">
+      <h1>E-commerce Framework – Complete Online Store Starter</h1>
+      <p class="subtitle">A modern e-commerce framework built with Vite + React + TypeScript. Includes a full storefront, shopping cart, checkout, customer accounts, and admin panel. Easy to customize for any type of product.</p>
+      <div class="buttons">
+        <a href="#" class="btn btn-primary">Download Source Code</a>
+        <a href="#" class="btn btn-secondary">View Live Demo</a>
+      </div>
+      <p class="small-line">Free • Easy to Customize • Production-Ready Structure</p>
+    </div>
+  </header>
+
+  <!-- Screenshot chính -->
+  <section>
+    <div class="container">
+      <div class="screenshot">{GIAO DIỆN CHÍNH}<br><small>Insert main homepage screenshot here.</small></div>
+    </div>
+  </section>
+
+  <!-- 2. Short Introduction -->
+  <section>
+    <div class="container">
+      <h2>Giới thiệu ngắn</h2>
+      <p>This is a ready-to-adapt e-commerce framework (starter kit) that already includes the core features of an online store. You only need to change the shop information, categories, products, and images to launch your own store.</p>
+      <h3 style="margin-top: 24px;">Perfect for:</h3>
+      <ul style="margin-left: 20px; margin-top: 8px;">
+        <li>Developers who want a clean, modern base</li>
+        <li>People who need a full e-commerce website quickly</li>
+        <li>Students and freelancers building real projects</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 3. Key Features -->
+  <section style="background: var(--gray-light);">
+    <div class="container">
+      <h2>Key Features</h2>
+      <div class="features-grid">
+        <div class="feature-card">
+          <h3>Product Browsing & Search</h3>
+          <p>Fast search, filter by category, brand, and price range. Grid/list view with pagination.</p>
+        </div>
+        <div class="feature-card">
+          <h3>Product Detail Page</h3>
+          <p>Images, description, attributes, variants (size, color, etc.), reviews, and related products.</p>
+        </div>
+        <div class="feature-card">
+          <h3>Shopping Cart & Checkout</h3>
+          <p>Add, update, and remove items. Supports Cash on Delivery and QR payment (can be enabled/disabled). Order confirmation page included.</p>
+        </div>
+        <div class="feature-card">
+          <h3>Customer Accounts</h3>
+          <p>Register, login, profile management, shipping addresses, and order history.</p>
+        </div>
+        <div class="feature-card">
+          <h3>Admin Panel</h3>
+          <p>Manage products, orders, users, categories, brands, and store settings.</p>
+        </div>
+        <div class="feature-card">
+          <h3>Optional Features</h3>
+          <p>Product comparison (up to 4 products), Live chat widget, Admin support inbox & audit log.</p>
+        </div>
+      </div>
+
+      <div class="screenshot" style="margin-top: 40px;">{TRANG SẢN PHẨM}<br><small>→ Product listing / products page</small></div>
+      <div class="screenshot">{BỘ LỌC}<br><small>→ Filter drawer / filtering interface</small></div>
+    </div>
+  </section>
+
+  <!-- 4. Tech Stack -->
+  <section>
+    <div class="container">
+      <h2>Tech Stack</h2>
+      <div class="tech-list">
+        <span class="tech-item">Vite 8</span>
+        <span class="tech-item">React 19</span>
+        <span class="tech-item">TypeScript</span>
+        <span class="tech-item">React Router 7</span>
+        <span class="tech-item">Lucide React</span>
+        <span class="tech-item">Pure CSS</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. Quick Start -->
+  <section style="background: var(--gray-light);">
+    <div class="container">
+      <h2>Quick Start</h2>
+      <p><strong>Install and run locally:</strong></p>
+      <pre style="background: #2d2d2d; color: #f8f8f2; padding: 16px; border-radius: 8px; overflow-x: auto; margin: 16px 0;">
+npm install
+npm run dev</pre>
+      <p>Open <strong>http://localhost:5173</strong> in your browser.</p>
+
+      <h3 style="margin-top: 30px;">Demo Accounts</h3>
+      <table>
+        <thead>
+          <tr><th>Role</th><th>Email</th><th>Password</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Admin</td><td>admin@example.com</td><td>Admin@12345</td></tr>
+          <tr><td>Customer</td><td>customer@example.com</td><td>Customer@123</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- 6. How to Customize -->
+  <section>
+    <div class="container">
+      <h2>How to Customize</h2>
+      <ol style="margin-left: 20px;">
+        <li><strong>Store Information</strong> – Edit src/config.ts (shop name, logo, slogan, hotline, email, categories).</li>
+        <li><strong>Products & Brands</strong> – Update src/data/products.json and src/data/brands.json.</li>
+        <li><strong>Images</strong> – Place product images in public/products/&lt;slug&gt;/. Add logo and banners in public/.</li>
+        <li><strong>Enable/Disable Features</strong> – Toggle features in the FEATURES object inside src/config.ts.</li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 7. FAQ -->
+  <section style="background: var(--gray-light);">
+    <div class="container">
+      <h2>FAQ</h2>
+      <div class="faq-item">
+        <strong>Does this include a real backend?</strong>
+        <p>Currently it is a demo version. Data is stored in localStorage and local files. You can connect a real backend later.</p>
+      </div>
+      <div class="faq-item">
+        <strong>Can I use this for a real online store?</strong>
+        <p>Yes, as a solid foundation. You’ll need to add a proper backend, real payment gateway, and security measures before going live.</p>
+      </div>
+      <div class="faq-item">
+        <strong>Is the interface in English?</strong>
+        <p>The default UI text is in Vietnamese, but you can easily translate it or replace all text strings.</p>
+      </div>
+      <div class="faq-item">
+        <strong>Is it responsive?</strong>
+        <p>Yes. The layout is fully responsive and works well on both desktop and mobile.</p>
+      </div>
+      <div class="faq-item">
+        <strong>What is the license?</strong>
+        <p>Currently free to download and use. You can modify and build upon it.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. Additional Screenshots -->
+  <section>
+    <div class="container">
+      <div class="screenshot">{TRANG ADMIN}<br><small>→ Admin panel screenshot</small></div>
+      <div class="screenshot">{THANH TOÁN}<br><small>→ Checkout / payment page screenshot</small></div>
+    </div>
+  </section>
+
+  <!-- 9. Final CTA -->
+  <section class="cta">
+    <div class="container">
+      <h2>Ready to get started?</h2>
+      <p style="margin: 16px 0 24px;">Download the source code and turn it into your own online store in minutes.</p>
+      <a href="#" class="btn">Download Free Source Code</a>
+    </div>
+  </section>
+
+  <!-- 10. Footer -->
+  <footer>
+    <div class="container">
+      <p><strong>E-commerce Framework</strong></p>
+      <p>Modern React e-commerce starter</p>
+      <p style="margin: 12px 0;">Contact: Your Email / Social links</p>
+      <p>&copy; 2026</p>
+    </div>
+  </footer>
+
+</body>
+</html>
